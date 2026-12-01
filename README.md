@@ -1,42 +1,27 @@
-<h1 data-importer="text" align="left">Proyecto Vass</h1>
+# <h1 data-importer="text" align="center">Project Vass</h1>
+# <h1 data-importer="text" align="center">Technical Test – QA Automation Tester</h1>
 
-###
+## 📌 Descripción del proyecto
 
-<p data-importer="text" align="left">
-  Este proyecto es una prueba técnica. 
-  
-  * La primer fase de la prueba consiste en desarrollar una página web en Java que reciba una palabra y valide si esa palabra es un palíndromo. 
-  
-    Si la palabra ingresada es un palíndromo se desplegara un mensaje:
-  
-    '¡La palabra '[palabra]' es palíndromo.!' 
-  
-    en caso de no serlo un palíndromo se desplegara el mensaje:
-    
-    '¡La palabra '[palabra]' NO es palíndromo.!'.
-  
-  * En la segunda fase se realizará la automatización del validador de palabras, ingresando valores validos e inválidos.</p>
+Bienvenido al repositorio de la prueba técnica para el puesto de **QA Automation Tester**.
 
-###
+El objetivo de este proyecto es demostrar conocimientos y habilidades en desarrollo de aplicaciones, diseño de casos de prueba, automatización de pruebas de software y validación de funcionalidades.
 
-<h2 data-importer="text" align="left">Tecnologías usadas</h2>
+La prueba técnica está dividida en **tres fases**, las cuales permitirán evaluar diferentes competencias relacionadas con el desarrollo y aseguramiento de la calidad de software.
 
-###
+---
 
-<p data-importer="text" align="left">Java<br>Cypress<br>Selenium</p>
+## 🎯 Objetivo general
 
-###
+Desarrollar una aplicación web que permita validar palabras y frases para determinar si son palíndromos, posteriormente implementar pruebas automatizadas que verifiquen su correcto funcionamiento y completar una tercera fase de evaluación técnica.
 
-<h2 data-importer="text" align="left"></h2>
+## 🚀 Fases de la prueba técnica
 
-###
+### Fase 1. Desarrollo de la aplicación web
+**Objetivo:** Crear una aplicación web utilizando Java que permita ingresar palabras o frases y determinar si corresponden a un palíndromo.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="40" alt="selenium logo"  />
-</div>
+### Fase 2. Automatización de pruebas funcionales con Cypress
+Objetivo: Diseñar e implementar pruebas automatizadas utilizando Cypress para validar las funcionalidades de la aplicación web desarrollada en la primera fase.
 
-###
+### Fase 3. Automatización de pruebas funcionales con Selenium
+Objetivo: Implementar una segunda solución de automatización utilizando Selenium WebDriver, con la finalidad de validar las funcionalidades de la misma aplicación web desarrollada en la primera fase.
