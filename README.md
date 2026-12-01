@@ -25,3 +25,65 @@ Objetivo: Diseñar e implementar pruebas automatizadas utilizando Cypress para v
 
 ### Fase 3. Automatización de pruebas funcionales con Selenium
 Objetivo: Implementar una segunda solución de automatización utilizando Selenium WebDriver, con la finalidad de validar las funcionalidades de la misma aplicación web desarrollada en la primera fase.
+
+## 🛠️ Tecnologías y herramientas
+
+| Tecnología / Herramienta | Propósito |
+|---|---|
+| Java | Desarrollo de la aplicación web |
+| Cypress | Automatización de pruebas (Fase 2) |
+| Selenium WebDriver | Automatización de pruebas (Fase 3) |
+| Git | Control de versiones |
+| GitHub | Repositorio y documentación |
+
+---
+
+## 📂 Estructura del repositorio
+
+```text
+QA-Automation-Technical-Test/
+│
+├── WebApp
+│   └── Aplicación web desarrollada en Java
+│
+├── TestAutomation/
+│   ├── cypress/
+│   |    └── cypress-testing-app/
+│   |          └── cypress/
+│   |                ├── e2e/
+│   |                ├── fixtures/
+│   |                └── support/
+│   |
+│   ├── selenium/
+|         └── selenium-test-app/
+|               ├── src/
+|               |    ├── test/
+|               |    └── main/
+|               └── reports/
+│
+├── test-cases/
+│   └── Casos de prueba
+│
+├── test-evidence/
+│   ├── cypress/
+│   └── selenium/
+│
+└── README.md
+```
+
+---
+
+## ▶️ Ejecución del proyecto
+
+Las instrucciones de instalación, configuración y ejecución de cada fase se documentarán en sus respectivas carpetas conforme avance el desarrollo.
+
+
+## 👨‍💻 Consideraciones finales
+
+Este repositorio contiene el desarrollo de una prueba técnica orientada al perfil de **QA Automation Tester**.
+
+A través de sus tres fases se busca demostrar la capacidad de desarrollar una aplicación, diseñar escenarios de prueba y automatizar procesos de validación utilizando dos herramientas ampliamente utilizadas en el ecosistema de QA Automation: Cypress y Selenium.
+
+El código fuente, los casos de prueba, las evidencias y los resultados estarán disponibles en este repositorio para su revisión y evaluación.
+
+**¡Gracias por revisar este proyecto!**
