@@ -1,0 +1,20 @@
+package com.neology.test;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class scriptTestpalindromo {
+	
+	public void test() throws InterruptedException {
+		// TODO Auto-generated method stub
+		// Driver
+		WebDriver driver;
+		
+		WebDriverManager.chromedriver().setup();
+		driver = new ChromeDriver();
+		
+	}
+
+}

@@ -1,0 +1,27 @@
+package com.neology.test;
+
+import java.util.concurrent.TimeUnit;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class scriptTestpalindromo {
+	
+	public void test() throws InterruptedException {
+ 
+		// Driver
+		WebDriver driver;
+		
+		// Inicialización de webdriver para Chrome
+		WebDriverManager.chromedriver().setup();
+		driver = new ChromeDriver();
+		
+		// WebElements
+		
+		driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
+		
+	}
+
+}
