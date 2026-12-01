@@ -1,1 +1,5 @@
+### Fase 2. Automatización de pruebas funcionales con Cypress
+Objetivo: Diseñar e implementar pruebas automatizadas utilizando Cypress para validar las funcionalidades de la aplicación web desarrollada en la primera fase.
 
+### Fase 3. Automatización de pruebas funcionales con Selenium
+Objetivo: Implementar una segunda solución de automatización utilizando Selenium WebDriver, con la finalidad de validar las funcionalidades de la misma aplicación web desarrollada en la primera fase.
